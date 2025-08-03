@@ -13,7 +13,7 @@ climate_change_modeling_project/
 ├── notebooks/ # Jupyter notebooks for analysis
 ├── outputs/ # Generated plots and visualizations
 ├── models/ # Saved ML models
-├── docs/ # Documentation (README, reports)
+├── docs/ # Documentation (README, requirements.txt)
 
 
 ## ⚙ Installation
@@ -91,8 +91,8 @@ This project is for educational purposes.
 You are free to use and modify it with proper attribution.
 
 👤 Author
-Your Name
-📧 your.email@example.com
+Joyosmita Paul(internship project)
+📧 joyosmitapaul@gmail.com
 📅 2025
 
 
